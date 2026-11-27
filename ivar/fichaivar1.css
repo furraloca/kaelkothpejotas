@@ -169,5 +169,89 @@
 }
 
 
+.otrodatonumb{
+  width: 330px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  gap: 0px 10px;
+}
+
+.otrodatonumb-1{
+  position: relative;
+  width: 35px;
+  height: 35px;
+  transform: rotate(45deg);
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  border: 1px solid;
+  border-image-slice: 1;
+  border-width: 1px;
+  border-image-source: linear-gradient(to right, color-mix(in srgb, var(--northel) 22%, #000), var(--northel));
+  
+}
+
+.otrodatonumb linea1{
+  position: relative;
+  left: 0px;
+  width: 65px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--northel));
+}
+
+.otrodatonumb linea2{
+  position: relative;
+  right: 0px;
+  width: 65px;
+  height: 1px;
+  background: linear-gradient(to left, transparent, var(--northel));
+}
+
+.otrolinea{
+  height: 25px;
+  width: 1px;
+  position: relative;
+  top: 10px;
+  display: block;
+  margin: 0 auto;
+  background: linear-gradient(to bottom, var(--northel), transparent);
+}
+
+.otrodatonumb-1 t{
+  display: block;
+  transform: rotate(-45deg);
+  font-family: "ivarfont1"; 
+  font-size: 26px;
+  line-height: 100%;
+  color: transparent;
+  text-shadow: 1px 1px var(--northel);
+  -webkit-text-stroke: .1px #ababab;
+  font-weight: 900;
+}
+
+.otrodato{
+  width: 335px;
+  line-height: 130%;
+  color: #ababab;
+  font-size: 13px;
+  font-family: "Caudex", serif;
+  display: block;
+  margin: 0 auto;
+  text-align: justify;
+  margin-top: 20px;
+}
+
+.otrodatonumb-1 i{
+  display: block;
+  color: var(--northel);
+  font-size: 18px;
+  transform: rotate(-45deg);
+}
 
 
