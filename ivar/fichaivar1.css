@@ -5,7 +5,7 @@
 
 
 .marcoiv{
-  width: 280px;
+  width: 260px;
   height: 180px;
   position: relative;
   padding: 20px;
@@ -91,7 +91,7 @@
 
 
 .marcoivd{
-  width: 270px;
+  width: 250px;
   height: 170px;
   position: relative;
   padding: 5px;
@@ -134,7 +134,7 @@
 .marcoivd txt:after{
   position: absolute;
   top: 24px;
-  right: 78px;
+  right: 72px;
   content: "";
   width: 5px;
   height: 5px;
