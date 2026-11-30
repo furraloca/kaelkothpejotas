@@ -49,8 +49,8 @@
   border-image-slice: 1;
   border-image-source: linear-gradient(
     to right,
-    color-mix(in srgb, var(--northel, #ababab) 28%, #000),
-    var(--northel)
+    color-mix(in srgb, var(--groups, #ababab) 28%, #000),
+    var(--groups)
   );
   background: transparent;
   transition:
@@ -58,7 +58,7 @@
 }
 
 .ivarsig1:hover .ivarsup tria,.ivarsig1:hover .ivarsd2 tria{
-  background: var(--northel);
+  background: var(--groups);
   transition:
     background 0.85s ease-in-out 0.45s;
 }
