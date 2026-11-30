@@ -1,0 +1,382 @@
+@font-face {font-family: "ivarfont1"; src: url('https://FURRALOCA.github.io/kaelkothpejotas/ivar/DISPATERVF.ttf');}
+
+@font-face {font-family: "ivarfont2"; src: url('https://FURRALOCA.github.io/kaelkothpejotas/ivar/CELTG___.TTF');}
+
+.ivarsig1{
+  width: 380px;
+  height: 225px;
+  margin: 0 auto;
+  position: relative;
+  display: flex; 
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+
+.ivarsup{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px 5px;
+  position: relative;
+  width: 368px;
+  overflow: hidden;
+  height: 20px;
+  margin: 0px 10px;
+}
+
+.ivarsup l1{
+  width: 168px;
+  height: 1px;
+  background: var(--groups);
+  transition:
+    width 0.85s ease-in-out 0.45s;
+}
+
+.ivarsig1:hover .ivarsup l1{
+  width: 0px;
+  transition:
+    width 0.85s ease-in-out 0.45s;
+}
+
+.ivarsup tria,.ivarsd2 tria{
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+  position: relative;
+  border-style: solid;
+  border-width: 1px;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--northel, #ababab) 28%, #000),
+    var(--northel)
+  );
+  background: transparent;
+  transition:
+    background 0.85s ease-in-out 0.45s;
+}
+
+.ivarsig1:hover .ivarsup tria,.ivarsig1:hover .ivarsd2 tria{
+  background: var(--northel);
+  transition:
+    background 0.85s ease-in-out 0.45s;
+}
+
+.ivarsup tria:after,.ivarsd2 tria:after{
+  position: absolute;
+  content:"";
+  width: 4px;
+  height: 4px;
+  background: var(--groups);
+  top: 3px;
+  left: 3px;
+}
+
+.ivarsup l2{
+  width: 168px;
+  height: 1px;
+  background: var(--groups);
+}
+
+.ivarsup t2{
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width: 168px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.85s ease-in-out 0s;
+}
+
+.ivarsig1:hover .ivarsup t2{
+  opacity: 1;
+  transition: opacity 0.85s ease-in-out 0.65s;
+}
+
+.ivarsup txt2{
+  display: block;
+  text-transform: uppercase;
+  font-family: "Caudex", serif;
+  font-size: 8px;
+  letter-spacing: .5px;
+  text-shadow: 1px 1px 0px #000;
+  color: #ababab;
+  filter: blur(8px);
+  transform: translateY(-25px);
+  transition: all 0.85s ease-in-out 0s;
+}
+
+.ivarsig1:hover .ivarsup txt2{
+  filter: blur(0px);
+  transform: translateY(0px);
+  transition: all 0.85s ease-in-out 0.65s;
+}
+
+
+
+
+.ivarsd{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 0px;
+  position: relative;
+  width: 368px;
+  overflow: hidden;
+  height: 200px;
+  margin: 0px 10px;
+}
+
+.ivarsd1{
+  width: 90px;
+  height: 200px;
+  position: relative;
+  background: url(https://i.imgur.com/itC9rbJ.gif);
+  background-size: 222%;
+  background-position: 50% 50%;
+  overflow: hidden;
+  transition: all 0.85s ease-in-out 0.65s;
+}
+
+.ivarsig1:hover .ivarsd1{
+  background-size: 280%;
+  background-position: 45% 30%;
+  transition: all 0.85s ease-in-out 0.65s;
+}
+
+.ivarsd1 fil{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background: var(--groups);
+  mix-blend-mode: multiply;
+  backdrop-filter: grayscale(1)contrast(134%)brightness(70%);
+}
+
+
+
+
+.ivarsd2{
+  width: 20px;
+  height: 198px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 5px 0px;
+  padding-bottom: 5px;
+}
+
+.ivarsd2 l3{
+  height: 88px;
+  width: 1px;
+  background: var(--groups);
+}
+
+.ivarsd2 l4{
+  height: 0px;
+  width: 1px;
+  background: var(--groups);
+  transition:
+    height 0.85s ease-in-out 0.45s;
+}
+
+.ivarsig1:hover .ivarsd2 l4{
+  height: 88px;
+  transition:
+    height 0.85s ease-in-out 0.45s;
+}
+
+
+.ivarsd2 t3{
+  position: absolute;
+  top: 0px;
+  height: 88px;
+  width: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding-left: 1px;
+  text-align: center;
+  opacity: 1;
+  filter: blur(0px);
+  font-family: "ivarfont1";
+  font-size: 26px;
+  line-height: 80%;
+  color: transparent;
+  text-shadow: 1px 1px var(--groups);
+  -webkit-text-stroke: .1px #ababab;
+  font-weight: 900;
+  transition: all 0.85s ease-in-out 0.45s;
+}
+
+.ivarsig1:hover .ivarsd2 t3{
+  opacity: 0;
+  filter: blur(6px);
+  transition: all 0.85s ease-in-out 0s;
+}
+
+
+
+
+.ivarsd3{
+  height: 200px;
+  width: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ivarsd3-f{
+  height: 200px;
+  width: 250px;
+  background: url(https://images4.imgbox.com/55/69/B6FjUSd6_o.jpg);
+  background-size: cover;
+  background-position: 0% 40%;
+}
+
+
+.ivarsd3-f fil2{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background: #333;
+  mix-blend-mode: overlay;
+  backdrop-filter: grayscale(1)contrast(92%)brightness(100%);
+}
+
+
+
+
+.ivarsd3-g{
+  width: 240px;
+  height: 202px;
+  overflow: hidden;
+  position: absolute;
+  z-index: 6;
+  right: -105px;
+  top: -1px;
+  clip-path: polygon(25% 0%, 100% 1%, 100% 100%, 25% 100%, 0% 50%);
+  transition: all 0.85s ease-in-out 0.45s;
+}
+
+.ivarsig1:hover .ivarsd3-g{
+  right: 0px;
+  transition: all 0.85s ease-in-out 0.65s;
+}
+
+.ivarsd3-g img{
+  width: 240px;
+  height: 202px;
+  object-fit: cover;
+  object-position: 20% 0%;
+}
+
+.ivarsd3-g fil3{
+  position: absolute;
+  z-index: 10;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background: var(--groups);
+  mix-blend-mode: multiply;
+  backdrop-filter: grayscale(1)brightness(120%)contrast(96%);
+}
+
+
+
+.ivarsd3 q1{
+  position: absolute;
+  z-index: 14;
+  right: 0px;
+  top: 0px;
+  filter: blur(6px);
+  opacity: 0;
+  width: 78px;
+  height: 100%;
+  line-height: 145%;
+  color: #ababab;
+  text-shadow: 1px 1px 0px #000;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: "ivarfont2";
+  font-size: 8px;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+  transition: all 0.85s ease-in-out 0s;
+}
+
+.ivarsd3 q1 b{
+  position: relative;
+  font-size: 11px;
+  line-height: 145%;
+  font-weight: 400;
+  color: var(--groups);
+  filter: blur(6px);
+  opacity: 0;
+  transition: all 0.85s ease-in-out 0s;
+}
+
+.ivarsig1:hover .ivarsd3 q1{
+  filter: blur(0px);
+  opacity: .7;
+  transition: all 0.85s ease-in-out 1.5s;
+}
+
+.ivarsig1:hover .ivarsd3 q1 b{
+  filter: blur(0px);
+  opacity: 1;
+  transition: all 0.85s ease-in-out 1.9s;
+}
+
+
+.ivarsd3 q1 l1{
+  position: absolute;
+  bottom: 0px;
+  right: -56px;
+  width: 56px;
+  height: 1px;
+  background: var(--groups);
+  opacity: 0;
+  transition: all 0.85s ease-in-out 0s;
+}
+
+.ivarsig1:hover .ivarsd3 q1 l1{
+  opacity: 1;
+  right: 0px;
+  transition: all 0.85s ease-in-out 1.9s;
+}
+
+.ivarsd3 q1 i{
+  font-size: 24px;
+  padding-bottom: 4px;
+  color: var(--groups);
+  filter: drop-shadow(0px 0px 6px var(--groups));
+  animation: jump-shakingi 2s ease-in-out infinite;
+}
+
+
+@keyframes jump-shakingi {
+  0% { transform: translateX(0) }
+  25% { transform: translateY(-6px) }
+  35% { transform: translateY(-6px) rotate(15deg) }
+  55% { transform: translateY(-6px) rotate(-15deg) }
+  65% { transform: translateY(-6px) rotate(15deg) }
+  75% { transform: translateY(-6px) rotate(-15deg) }
+  100% { transform: translateY(0) rotate(0) }
+}
+
+
