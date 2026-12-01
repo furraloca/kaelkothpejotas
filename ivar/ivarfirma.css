@@ -214,7 +214,7 @@
   text-shadow: 1px 1px var(--groups);
   -webkit-text-stroke: .1px #ababab;
   font-weight: 900;
-  transition: all 0.85s ease-in-out 0.45s;
+  transition: all 0.85s ease-in-out 0.95s;
 }
 
 .ivarsig1:hover .ivarsd2 t3{
