@@ -55,7 +55,7 @@
   right: -22px;
   width: 80px;
   height: 1px;
-  background: linear-gradient(to right, var(--northel), transparent);
+  background: linear-gradient(to left, var(--northel), transparent);
 }
 .lineade:after{
   position: absolute;
@@ -64,7 +64,7 @@
   right: 0px;
   width: 1px;
   height: 80px;
-  background: linear-gradient(to bottom, var(--northel), transparent);
+  background: linear-gradient(to top, var(--northel), transparent);
 }
 
 
