@@ -333,7 +333,7 @@
   transform: rotate(45deg);
   position: absolute;
   bottom: -40px;
-  opacity: .5;
+  opacity: 1;
 }
 
 .pivarendbg{
