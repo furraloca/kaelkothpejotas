@@ -1,0 +1,393 @@
+@font-face {font-family: "ivarfont1"; src: url('https://FURRALOCA.github.io/kaelkothpejotas/ivar/DISPATERVF.ttf');}
+
+@font-face {font-family: "ivarfont2"; src: url('https://FURRALOCA.github.io/kaelkothpejotas/ivar/CELTG___.TTF');}
+
+
+.postivar1 {
+  width: 480px;
+  margin: 0 auto;
+  position: relative;
+}
+
+
+.pivar1tit{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+
+.pivar1tit t{
+  font-family: "ivarfont1";
+  font-size: 52px;
+  line-height: 100%;
+  color: transparent;
+  text-shadow: 1px 1px var(--groups);
+  -webkit-text-stroke: .1px #ababab;
+  font-weight: 900;
+}
+
+.pivar1tit sub{
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-family: "ivarfont2";
+  font-size: 9px;
+  letter-spacing: 1px;
+  line-height: 100%;
+  text-transform: uppercase;
+  padding-bottom: 2px;
+  color: #ababab;
+}
+
+
+.pivar1icon{
+  margin: 0 auto;
+  width: 85px;
+  height: 85px;
+  background: url(https://images4.imgbox.com/05/f5/j3R7vqJ0_o.png);
+  background-size: cover;
+  background-position: 50% 50%;
+  filter: grayscale(1)drop-shadow(0px 0px 4px var(--groups))contrast(90%);
+  opacity: .6;
+}
+
+
+.pivar1datos1,.pivar1datos2{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+}
+
+
+.pivar1datos1 fec,.pivar1datos1 lug{
+  position: relative;
+  width: 180px;
+  height: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  border: 1px solid;
+  border-image-slice: 1;
+  border-width: 1px;
+  border-image-source: linear-gradient(to right, transparent, var(--groups), transparent);
+}
+
+
+.pivar1datos1 fec:after,.pivar1datos1 lug:after{
+  position: absolute;
+  content: "";
+  background: var(--groups);
+  border: 1px solid #181818;
+  width: 5px;
+  height: 5px;
+  transform: rotate(45deg);
+  top: -3px;
+}
+
+
+.pivar1datos1 dotx{
+  display: block;
+  color: #ababab;
+  line-height: 100%;
+  text-transform: uppercase;
+  font-family: "Caudex", serif;
+  font-size: 8.5px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 0px #000;
+  font-weight: 900;
+  text-align: center;
+}
+
+.pivar1datos1 dotx b{
+  display: block;
+  line-height: 100%;
+  font-size: 10px;
+  width: 100%;
+  color: var(--groups);
+  letter-spacing: 0px;
+}
+
+
+.pivar1datos1 fec i{
+  position: absolute;
+  opacity: .3;
+  color: var(--groups);
+  left: 20px;
+  font-size: 38px;
+}
+
+
+.pivar1datos1 lug i{
+  position: absolute;
+  opacity: .3;
+  color: var(--groups);
+  right: 20px;
+  font-size: 38px;
+}
+
+
+
+
+
+.pivar1datos2{
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+}
+
+
+
+.pivar1datos2 tw{
+  position: relative;
+  width: 220px;
+  display: block;
+  color: #ababab;
+  text-transform: uppercase;
+  font-family: "Caudex", serif;
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 0px #000;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+
+.pivar1datos2 tw txt{
+  display: block;
+}
+
+.pivar1datos2 tw b{
+  font-size: 8px;
+  position: relative;
+  padding: 2px 6px;
+  background: color-mix(in srgb, var(--groups) 32%, #000);
+  font-weight: 400;
+}
+
+
+.pivar1datos2 tw b:after{
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-top: 1px dotted var(--groups);
+  border-left: 1px dotted var(--groups);
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+
+.pivar1datos2 tw b:before{
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-bottom: 1px dotted var(--groups);
+  border-right: 1px dotted var(--groups);
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+}
+
+
+.pivar1datos2 pana{
+  position: relative;
+  width: 220px;
+  display: block;
+  color: #ababab;
+  text-transform: uppercase;
+  font-family: "Caudex", serif;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 900;
+  line-height: 150%;
+  text-align: right;
+}
+
+
+.pivar1datos2 a{
+  background: linear-gradient(115deg, #ababab, var(--groups), #ababab) 0 0 / 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fx-aurora 7s linear infinite;
+  letter-spacing: 0px;
+}
+
+@keyframes fx-aurora {
+  0%   { background-position: 0% 50%;}
+  100% { background-position: 300% 50%;}
+}
+
+.pivar1datos2 a{
+  text-decoration: none;
+}
+
+.pivarsep{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  position: relative;
+  margin: 0 auto;
+  padding: 25px 0px 0px 0px;
+}
+
+
+.pivarsep tria{
+  width: 8px;
+  height: 8px;
+  background: var(--groups);
+  outline: 1px solid #181818;
+  outline-offset: -2px;
+  border: 1px solid #181818;
+  transform: rotate(45deg);
+  position: relative;
+}
+
+
+.pivarsep:before{
+  width: 49%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--groups));
+  content: "";
+  position: absolute;
+  left: -2px;
+}
+
+.pivarsep:after{
+  width: 49%;
+  height: 1px;
+  background: linear-gradient(to left, transparent, var(--groups));
+  content: "";
+  position: absolute;
+  right: -2px;
+}
+
+
+
+.pivartexto{
+  width: 480px;
+  margin: 0 auto;
+  position: relative;
+  display: block;
+  padding: 40px 0px;
+  font-family: "Caudex", serif;
+  font-size: 15.5px;
+  line-height: 150%;
+  color: #ababab;
+  text-align: justify;
+}
+
+
+.initialiv{
+  font-family: "ivarfont1";
+  font-size: 80px;
+  font-weight: 900;
+  float: left;
+  width: 55px;
+  text-align: center;
+  padding-top: 0px;
+  padding-right: 10px;
+  background: -webkit-linear-gradient(var(--groups), #000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 100%;
+  text-shadow: 2px 3px 0px #181818;
+}
+
+
+
+.pivarend{
+  margin: 0 auto;
+  width: 190px;
+  height: 190px;
+  background: url(https://images4.imgbox.com/91/43/17VCGT9Y_o.png);
+  background-size: cover;
+  background-position: 50% 50%;
+  filter: drop-shadow(0px 0px 4px var(--groups))contrast(90%);
+  opacity: .5;
+  position: absolute;
+}
+
+.pivarendbg:after{
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: var(--groups);
+  outline: 1px solid #181818;
+  outline-offset: -3px;
+  border: 1px solid #181818;
+  transform: rotate(45deg);
+  position: absolute;
+  bottom: -40px;
+  opacity: .5;
+}
+
+.pivarendbg{
+  padding-top: 80px;
+  padding-bottom: 20px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+
+.pivarendbg sub{
+  position: relative;
+  display: block;
+  text-align: center;
+  font-family: "ivarfont2";
+  font-size: 8px;
+  letter-spacing: 1px;
+  line-height: 100%;
+  text-transform: uppercase;
+  padding-bottom: 2px;
+  color: #ababab;
+  text-shadow: 1px 1px 0px #000;
+}
+
+.pivarendbg t{
+  display: block;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  font-family: "ivarfont1";
+  font-size: 35px;
+  line-height: 100%;
+  color: transparent;
+  text-shadow: 1px 1px var(--groups);
+  -webkit-text-stroke: .1px #ababab;
+  font-weight: 900;
+}
+
+
+.pivarendbg lin{
+  margin: 0 auto;
+  position: absolute;
+  top: 0px;
+  margin-left: 1px;
+  width: 1px;
+  height: 30px;
+  background: linear-gradient(to bottom, var(--groups), #020202);
+  filter: drop-shadow(0px 0px 4px var(--groups));
+}
+
+
+
+
