@@ -1,0 +1,461 @@
+@font-face {font-family: "erisfont1"; src: url('https://dl.dropbox.com/scl/fi/6w68wwkvg1dcndxresfr1/Offenbacher-Reform-CAT.ttf?rlkey=a293dduxr2fr6bjo1okkcueds&st=kw9m7kdy');}
+
+@font-face {font-family: "joltenfont1"; src: url('https://FURRALOCA.github.io/kaelkothpejotas/jolteneris/holyrose-bonbongothique.woff');}
+
+
+.eriltenff {
+  position: relative;
+  margin: 0 auto;
+  width: 398px;
+  height: 208px;
+  border: 1px solid transparent;
+  background:
+        linear-gradient(#121212, #121212) padding-box,
+        linear-gradient(90deg, var(--groups), #181818, #181818, var(--groups)) border-box;
+    background-size: 100% 100%, 200% 100%;
+  animation: borde2 8s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+@keyframes borde2 {
+    from {
+        background-position: 0 0, 0% 0;
+    }
+    to {
+        background-position: 0 0, 200% 0;
+    }
+}
+
+/** IZQUIERDA **/
+.eriltenff-1{
+  width: 94px;
+  height: 204px;
+  background: #181818;
+  position: relative;
+}
+
+.eriltenff-1f{
+  width: 94px;
+  height: 204px;
+  position: relative;
+  background: url(https://i.pinimg.com/474x/30/48/e8/3048e87e8e97d0917673adc136d70545.jpg);
+  background-size: 245%;
+  background-position: 50% 50%;
+  overflow: hidden;
+  transition: all 0.7s ease-in-out 0.65s;
+}
+
+.jolten.eriltenff-1f{
+  background: url(https://images4.imgbox.com/bf/87/ILLaKHlb_o.jpg);
+  background-size: 245%;
+  background-position: 50% 50%;
+  filter: brightness(130%);
+}
+
+.eriltenff-1f bw,.eriltenff-3f bw{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background: var(--groups);
+  mix-blend-mode: multiply;
+  backdrop-filter: grayscale(1)contrast(90%)brightness(70%);
+  transition: all 0.7s ease-in-out 0.65s;
+}
+
+.eriltenff:hover .eriltenff-1f,.eriltenff:hover .eriltenff-3f{
+  background-size: 345%;
+  transition: all 0.7s ease-in-out 0s;
+}
+
+.eriltenff:hover .eriltenff-1f bw,.eriltenff:hover .eriltenff-3f bw{
+  background: #333;
+  backdrop-filter: grayscale(1)contrast(100%)brightness(90%);
+  transition: all 0.7s ease-in-out 0s;
+}
+
+
+
+
+/** CENTRO **/
+.eriltenff-2{
+  width: 201px;
+  height: 204px;
+  background: #000;
+  position: relative;
+  margin: 0px 4px;
+  overflow: hidden;
+}
+
+.eriltenff-2mano{
+  width: 105px;
+  height: 105px;
+  background: url(https://images4.imgbox.com/fe/d7/Qt1NOGmk_o.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  filter: grayscale(1)drop-shadow(0px 0px 3px var(--groups))brightness(85%)contrast(90%)blur(0px);
+  position: absolute;
+  z-index: 15;
+  left: 140px;
+  bottom: 0px;
+  opacity: 1;
+  transition: all 0.7s ease-in-out 1.3s;
+}
+
+.eriltenff:hover .eriltenff-2mano{
+  filter: grayscale(1)drop-shadow(0px 0px 3px var(--groups))brightness(75%)contrast(99%)blur(8px);
+  bottom: -15px;
+  opacity: 0;
+  transition: all 0.7s ease-in-out 0s;
+}
+
+
+.jolten.eriltenff-2mano {
+  width: 115px;
+  height: 115px;
+  background: url(https://images4.imgbox.com/22/0e/2JfRQrvm_o.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  left: 170px;
+}
+
+
+
+.eriltenff-2bg{
+  width: 201px;
+  height: 204px;
+  position: relative;
+  background: url(https://i.pinimg.com/736x/c5/66/1e/c5661efc86c7f4d4a649ac73d31f56be.jpg);
+  background-size: cover;
+  background-position: 50% 50%;
+  filter: grayscale(1)brightness(35%)contrast(109%);
+  overflow: hidden;
+}
+
+
+.jolten.eriltenff-2bg{
+  background: url(https://images4.imgbox.com/8e/39/znO0pWT7_o.jpg);
+  background-size: cover;
+  background-position: 50% 50%;
+  filter: grayscale(1)brightness(40%)contrast(100%);
+}
+
+
+
+
+.eriltenff-2 rombo{
+  width: 202px;
+  height: 204px;
+  position: absolute;
+  z-index: 10;
+  top: -1px;
+  right: -40px;
+  clip-path: polygon(52% 0%, 100% 1%, 100% 100%, 52% 100%, 0% 50%);
+  transition: all 0.7s ease-in-out 0.65s;
+}
+
+.jolten.eriltenff-2 rombo{
+  left: -30px;
+  clip-path: polygon(0% 0%, 52% 0%, 100% 50%, 52% 100%, 0% 100%);
+
+}
+
+.eriltenff:hover .eriltenff-2 rombo{
+  right: -202px;
+  transition: all 0.7s ease-in-out 0.50s;
+}
+
+.eriltenff:hover .jolten.eriltenff-2 rombo{
+  left: -202px;
+  transition: all 0.7s ease-in-out 0.50s;
+}
+
+.eriltenff-2 img{
+    width: 202px;
+    height: 204px;
+    object-fit: cover;
+    object-position: 50% 50%;
+    position: relative;
+}
+
+.jolten.eriltenff-2 img{
+    width: 202px;
+    height: 204px;
+    object-fit: cover;
+    object-position: 100% 100%;
+    position: relative;
+}
+
+
+.eriltenff-2bg2{
+  width: 204px;
+  height: 206px;
+  position: absolute;
+  z-index: 25;
+  top: -1px;
+  left: -1px;
+  background: url(https://i.imgur.com/8y6cpDg.gif);
+  background-size: cover;
+  background-position: 50% 50%;
+  filter: brightness(100%)contrast(100%);
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.7s ease-in-out 0s;
+}
+
+.jolten.eriltenff-2bg2 {
+  background: url(https://i.imgur.com/cH6hrCS.gif);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.eriltenff-2bg2 fil{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 30;
+  top: 0px;
+  left: 0px;
+  background: var(--groups);
+  mix-blend-mode: multiply;
+  backdrop-filter: grayscale(1);
+}
+
+.eriltenff:hover .eriltenff-2bg2{
+  opacity: 1;
+  transition: all 0.7s ease-in-out 1.1s;
+}
+
+.eriltenff-2txt{
+  height: auto;
+  width: 95px;
+  position: absolute;
+  bottom: 3px;
+  left: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  align-content: center;
+  font-family: "Gideon Roman", serif;
+  text-transform: uppercase;
+  line-height: 100%;
+  font-size: 10px;
+  text-shadow: 1px 1px 0px #000;
+  color: #ababab;
+  letter-spacing: .5px;
+  opacity: 1;
+  filter: blur(0px)drop-shadow(0px 0px 6px var(--groups));
+  transition: all 0.7s ease-in-out 1.3s;
+}
+
+.jeriltenff-2txt{
+  height: auto;
+  width: 95px;
+  position: absolute;
+  bottom: 3px;
+  right: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  align-content: center;
+  font-family: "Gideon Roman", serif;
+  text-transform: uppercase;
+  line-height: 100%;
+  font-size: 10px;
+  text-shadow: 1px 1px 0px #000;
+  color: #ababab;
+  letter-spacing: .5px;
+  opacity: 1;
+  filter: blur(0px)drop-shadow(0px 0px 6px var(--groups));
+  transition: all 0.7s ease-in-out 1.3s;
+}
+
+.eriltenff-2txt t{
+  text-transform: none;
+  font-family: "erisfont1";
+  line-height: 100%;
+  font-size: 20px;
+  font-wegith: 800;
+  letter-spacing: 0px;
+  color: var(--groups);
+  width: 95%;
+  display: block;
+  text-align: left;
+  position: relative;
+}
+
+.jeriltenff-2txt t{
+  text-transform: none;
+  font-family: "joltenfont1";
+  line-height: 70%;
+  font-size: 28px;
+  font-wegith: 800;
+  letter-spacing: 0px;
+  color: var(--groups);
+  width: 95%;
+  display: block;
+  text-align: right;
+  position: relative;
+}
+
+.eriltenff:hover .eriltenff-2txt,.eriltenff:hover .jeriltenff-2txt{
+  filter: blur(8px)drop-shadow(0px 0px 6px var(--groups));
+  bottom: -15px;
+  opacity: 0;
+  transition: all 0.7s ease-in-out 0s;
+}
+
+
+.eriltenff-2bg2 q1{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 35;
+  top: 0px;
+  left: 0px;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-family: "Gideon Roman", serif;
+  text-transform: uppercase;
+  line-height: 150%;
+  font-size: 8px;
+  text-shadow: 1px 1px 0px #000;
+  letter-spacing: .5px;
+  background: rgba(0,0,0, .5);
+  opacity: 0;
+  transition: all 0.7s ease-in-out 0s;
+}
+
+.eriltenff:hover .eriltenff-2bg2 q1{
+  opacity: 1;
+  transition: all 0.7s ease-in-out 2s;
+}
+
+.eriltenff-2bg2 q1 c{
+  padding: 0px 18px;
+  display: block;
+  text-align: justify;
+  color: #ababab;
+  filter: blur(8px);
+  transform: translateY(-15px);
+  transition: all 0.7s ease-in-out 0s;
+}
+
+.eriltenff:hover .eriltenff-2bg2 q1 c{
+  filter: blur(0px);
+  transform: translateY(0px);
+  transition: all 0.7s ease-in-out 2.0s;
+}
+
+.eriltenff-2bg2 q1 t{
+  width: 100%;
+  text-align: center;
+  text-transform: none;
+  font-family: "erisfont1";
+  line-height: 100%;
+  font-size: 25px;
+  font-wegith: 800;
+  letter-spacing: 0px;
+  color: var(--groups);
+  padding-bottom: 2px;
+  filter: blur(8px);
+  transform: translateY(-15px);
+  transition: all 0.7s ease-in-out 0s;
+}
+
+.eriltenff:hover .eriltenff-2bg2 q1 t{
+  filter: blur(0px);
+  transform: translateY(0px);
+  transition: all 0.7s ease-in-out 2.4s;
+}
+
+.jolten.eriltenff-2bg2 q1 t{
+  font-family: "joltenfont1";
+  font-size: 35px;
+  line-height: 85%
+}
+
+
+.eriltenff-2bg2 ico{
+  display: block;
+  font-size: 30px;
+  color: var(--groups);
+  width: 100%;
+  text-align: center;
+  position: relative;
+  animation: letterflickere 3s linear infinite;
+  opacity: 0.1;
+  text-shadow: 0px 0px 29px var(--groups);
+  padding-bottom: 6px;
+  filter: blur(8px);
+  transform: translateY(-15px);
+  transition: all 0.7s ease-in-out 0s;
+}
+
+.eriltenff:hover .eriltenff-2bg2 q1 ico{
+  filter: blur(0px);
+  transform: translateY(0px);
+  transition: all 0.7s ease-in-out 2.8s;
+}
+
+
+
+@keyframes letterflickere {
+  0% {opacity:0.1;text-shadow: 0px 0px 29px var(--groups);
+  }
+  2% {opacity:0.1;text-shadow: 0px 0px 29px var(--groups);
+  }
+  4% {opacity:1;text-shadow: 0px 0px 29px var(--groups);
+  }   
+  19% {opacity:1;text-shadow: 0px 0px 29px var(--groups);
+  }
+  21% {opacity:0.1;text-shadow: 0px 0px 29px var(--groups);
+  }
+  23% {opacity:1;text-shadow: 0px 0px 29px var(--groups);
+  } 
+  80% {opacity:1;text-shadow: 0px 0px 29px var(--groups);
+  }
+  83% {opacity:0.4;text-shadow: 0px 0px 29px var(--groups);
+  }
+  87% {opacity:1;text-shadow: 0px 0px 29px var(--groups);
+  }
+}
+
+
+
+
+/** DERECHA **/
+.eriltenff-3{
+  width: 94px;
+  height: 204px;
+  background: #181818;
+  position: relative;
+}
+
+.eriltenff-3f{
+  width: 94px;
+  height: 204px;
+  position: relative;
+  background: url(https://i.pinimg.com/736x/49/ee/1a/49ee1a2d3ba5d11b01477fab8c1058e2.jpg);
+  background-size: 195%;
+  background-position: 50% 50%;
+  overflow: hidden;
+  transition: all 0.7s ease-in-out 0.65s;
+}
+
+.jolten.eriltenff-3f{
+  background: url(https://images4.imgbox.com/d5/49/w2BVph1h_o.jpg);
+  background-size: 218%;
+  background-position: 50% 50%;
+}
+
+
