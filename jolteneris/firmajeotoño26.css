@@ -33,7 +33,7 @@
 .eriltenff-1{
   width: 94px;
   height: 204px;
-  background: #181818;
+  overflow: hidden;
   position: relative;
 }
 
@@ -85,7 +85,6 @@
 .eriltenff-2{
   width: 201px;
   height: 204px;
-  background: #000;
   position: relative;
   margin: 0px 4px;
   overflow: hidden;
@@ -437,7 +436,7 @@
 .eriltenff-3{
   width: 94px;
   height: 204px;
-  background: #181818;
+  overflow: hidden;
   position: relative;
 }
 
