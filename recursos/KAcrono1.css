@@ -368,7 +368,7 @@
   border: 1px solid;
   border-image-slice: 1;
   border-width: 1px;
-  border-image-source: linear-gradient(to left, transparent, var(--northel));
+  border-image-source: linear-gradient(to left, transparent, var(--groups));
   font-family: "Highborne";
   text-transform: none;
   border-left: 0px;
@@ -520,7 +520,7 @@
 }
 
 .KAcrrecogidito{
-  max-height: 775px;
+  max-height: 785px;
   width: 100%;
   position: relative;
   overflow: auto;
