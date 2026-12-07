@@ -1,0 +1,531 @@
+.KAcrv1{
+  width: 820px;
+  height: auto;
+  margin: 0 auto;
+  position: relative;
+}
+
+.KAcrv1header{
+  width: 820px;
+  height: 200px;
+  display: flex;
+  position: relative;
+  outline: 2px solid #181818;
+  outline-offset: 0px;
+  corner-shape: bevel;
+  border-radius: 12px;
+  border: 2px solid #121212;
+  overflow: hidden;
+}
+
+.KAcrv1header-iz{
+  width: 520px;
+  height: 200px;
+  position: relative;
+}
+
+.KAcrv1header-iz img{
+  width: 520px;
+  height: 200px;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.KAcrv1header-iz fil{
+  position: absolute;
+  z-index: 5;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background: var(--groups);
+  mix-blend-mode: multiply;
+  backdrop-filter: grayscale(1);
+}
+
+.KAcrv1header-iz fil2{
+  position: absolute;
+  z-index: 6;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, #000000, rgba(0, 0, 0, .7), transparent);
+  opacity: .8;
+  backdrop-filter: blur(.5px) brightness(80%) contrast(98%);
+}
+
+.KAcrv1header-iz tit{
+  position: absolute;
+  z-index: 7;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-content: flex-end;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.KAcrv1header-iz t{
+  display: block;
+  padding-left: 10px;
+  padding-bottom: 5px;
+  font-family: "Highborne";
+  font-size: 42px;
+  font-weight: 900;
+  background: -webkit-linear-gradient(var(--groups), #000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 100%;
+  text-shadow: 2px 2px 0px #000;
+}
+
+.KAcrv1header-iz t b{
+  color: var(--groups);
+  background: -webkit-linear-gradient(var(--groups), #000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: var(--groups);
+}
+
+.KAcrv1header-de{
+  width: 300px;
+  height: 200px;
+  position: relative;
+}
+
+.KAcrv1header-de img{
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  object-position: 50% 50%;
+  filter: grayscale(1)brightness(35%)contrast(98%);
+}
+
+.KAcrv1header-de fil3{
+  position: absolute;
+  z-index: 5;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, #000000, rgba(0, 0, 0, .6), transparent);
+  backdrop-filter: blur(.7px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  gap: 15px 0px;
+  color: #ababab;
+  line-height: 100%;
+  font-size: 9.5px;
+  text-transform: uppercase;
+  font-family: "Cinzel", serif;
+  letter-spacing: .5px;
+  text-shadow: 1px 1px 0px #000;
+  font-weight: 600;
+}
+
+.KAcrv1header-de c{
+  width: 100%;
+  display: block;
+  text-align: center;
+  font-size: 13px;
+  position: relative;
+}
+
+.KAcrv1header-de c:before{
+  content: "";
+  position: absolute;
+  left: 40px;
+  top: 5px;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--groups));
+}
+
+.KAcrv1header-de c:after{
+  content: "";
+  position: absolute;
+  right: 40px;
+  top: 5px;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(to left, transparent, var(--groups));
+}
+
+.KAcrv1header-de div{
+  width: 140px;
+  padding-bottom: 2px;
+  display: block;
+  margin: 0px 5px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 1.0s ease-out;
+}
+
+.KAcrv1header-de div:hover{
+  letter-spacing: 1.5px;
+  transition: all 1.0s ease-out;
+}
+
+.KAcrv1header-de div:before{
+  content: "";
+  width: 100%;
+  height: 1px;
+  background: var(--groups);
+  position: absolute;
+  bottom: 0px;
+  left: -100%;
+  opacity: 1;
+  transition: left 1.0s ease-out, opacity 1.0s ease-out .90s;
+}
+
+.KAcrv1header-de div:hover::before {
+  left: 100%;
+  opacity: 0;
+  transition: left 1.0s ease-out, opacity 1.0s ease-out .20s;
+}
+
+.KAcrv1header-de div i{
+  color: var(--groups);
+  font-weight: 400;
+  text-shadow: 1px 1px 1px #000;
+  font-size: 18px;
+  padding-right: 5px;
+  transition: all 1.0s ease-out;
+}
+
+.KAcrv1header-de div:hover i{
+  color: #222;
+  text-shadow: 1px 1px 1px var(--groups);
+  transition: all 1.0s ease-out;
+}
+
+
+
+
+
+.KAcractivos{
+  width: 780px;
+  margin: 10px auto 0px auto;
+  position: relative;
+  max-height: 380px;
+}
+
+.KAcrcerrados{
+  width: 780px;
+  margin: 10px auto 0px auto;
+  position: relative;
+  max-height: 455px;
+}
+
+
+.KAcractivos tit{
+  font-family: "Highborne";
+  font-size: 35px;
+  font-weight: 900;
+  color: var(--groups);
+  display: block;
+  position: relative;
+  height: 40px;
+  line-height: 100%;
+  text-shadow: 2px 2px 0px #000;
+}
+
+.KAcrcerrados tit{
+  font-family: "Highborne";
+  font-size: 35px;
+  font-weight: 900;
+  color: #444;
+  display: block;
+  position: relative;
+  height: 40px;
+  line-height: 100%;
+  text-shadow: 2px 2px 0px #000;
+}
+
+.KAcractivos tit i,.KAcrcerrados tit i{
+  font-size: 22px;
+  text-shadow: 1px 1px 0px #000;
+}
+
+
+.KAcractivos-box{
+  width: 100%;
+  padding-left: 4px;
+  max-height: 330px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #101010 transparent;
+}
+
+.KAcractivos-box1{
+  width: 100%;
+  max-height: 330px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap: 10px 10px;
+}
+
+
+.KAcractivos-tema{
+  width: 378px;
+  height: 105px;
+  background: linear-gradient(120deg,color-mix(in srgb, var(--groups) 22%, transparent) 0%, transparent 100%);
+  outline: 1px solid #181818;
+  corner-shape: bevel;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  align-content: flex-start;
+  position: relative;
+  overflow: hidden;
+  filter: drop-shadow(0px 0px 0px color-mix(in srgb, #000 75%, transparent));
+  transition: all 1.0s ease-out;
+}
+
+.KAcractivos-tema:hover{
+  filter: drop-shadow(0px 0px 5px color-mix(in srgb, var(--groups) 75%, transparent));
+  transition: all 1.0s ease-out;
+}
+
+.cerrado.KAcractivos-tema{
+  outline: 1px solid #222;
+  background: linear-gradient(120deg,color-mix(in srgb, #333 22%, transparent) 0%, transparent 100%);
+}
+
+.cerrado.KAcractivos-tema:hover{
+  filter: drop-shadow(0px 0px 5px color-mix(in srgb, #555 75%, transparent));
+  transition: all 1.0s ease-out;
+}
+
+.KAcractivos-tema1{
+  width: 378px;
+  height: 75px;
+  position: relative;
+  display: flex;
+  line-height: 100%;
+  font-size: 8px;
+  text-transform: uppercase;
+  font-family: "Gideon Roman", serif;
+  letter-spacing: 0px;
+  text-shadow: 1px 1px 0px #000;
+}
+
+.KAcractivos-tema1 icon{
+  width: 10px;
+  height: 75px;
+  padding: 0px 10px;
+  font-size: 18px;
+  color: var(--groups);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0px 0px 5px color-mix(in srgb, #000 75%, transparent));
+}
+
+.cerrado.KAcractivos-tema1 icon{
+  color: #666;
+}
+
+.KAcractivos-tema3{
+  width: 368px;
+  height: 75px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: flex-start;
+  justify-content: flex-start;
+  gap: 6px 0px;
+  line-height: 100%;
+  font-size: 8.5px;
+  text-transform: uppercase;
+  font-family: "Gideon Roman", serif;
+  letter-spacing: 0px;
+  text-shadow: 1px 1px 0px #000;
+}
+
+.KAcractivos-tema1 nombre{
+  width: 340px;
+  height: 35px;
+  padding-top: 5px;
+  display: flex;
+  align-items: flex-end;
+  line-height: 100%;
+  font-size: 18px;
+  position: relative;
+  border: 1px solid;
+  border-image-slice: 1;
+  border-width: 1px;
+  border-image-source: linear-gradient(to left, transparent, var(--northel));
+  font-family: "Highborne";
+  text-transform: none;
+  border-left: 0px;
+  border-top: 0px;
+  border-right: 0px;
+  color: var(--groups);
+  font-weight: 900;
+  letter-spacing: 0px;
+  filter: drop-shadow(0px 0px 5px color-mix(in srgb, #000 55%, transparent));
+}
+
+.KAcractivos-tema1 nombre a:hover{
+  opacity: .4;
+  transition: all 1.0s ease-out;
+}
+
+.KAcractivos-tema1 nombre a{
+  text-decoration: none;
+  color: var(--groups);
+  transition: all 1.0s ease-out;
+}
+
+.cerrado.KAcractivos-tema1 nombre{
+  color: #666;
+  border: 1px solid;
+  border-image-slice: 1;
+  border-width: 1px;
+  border-image-source: linear-gradient(to left, transparent, #555);
+  border-left: 0px;
+  border-top: 0px;
+  border-right: 0px;
+}
+
+.cerrado.KAcractivos-tema1 nombre a{
+  color: #666;
+}
+
+
+.KAcractivos-tema1 datos{
+  display: flex;
+  align-items: flex-start;
+  height: 25px;
+  width: 340px;
+  color: #ababab;
+  text-align: justify;
+  line-height: 165%;
+}
+
+.KAcractivos-tema1 txt{
+  display: block;
+}
+
+.KAcractivos-tema1 b{
+  letter-spacing: 0px;
+  padding: 2px 3px;
+  background: color-mix(in srgb, #020202 30%, transparent);
+}
+
+
+
+.KAcractivos-tema2{
+  width: 378px;
+  height: 30px;
+  background: linear-gradient(-120deg,color-mix(in srgb, #020202 22%, transparent) 0%, transparent 100%);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  align-content: center;
+  color: #ababab;
+  text-transform: uppercase;
+  font-family: "Cinzel", serif;
+  letter-spacing: .5px;
+  text-shadow: 1px 1px 0px #000;
+}
+
+.KAcractivos-tema2 etiq{
+  display: block;
+  font-size: 7.5px;
+  text-transform: uppercase;
+  line-height: 100%;
+  padding: 5px 5px 3px 5px;
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--groups) 42%, transparent) 50%, transparent 100%);
+  margin-right: 5px;
+}
+
+.cerrado.KAcractivos-tema2 etiq{
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, #555 42%, transparent) 50%, transparent 100%);
+}
+
+
+
+
+.KAcrcerrados-box{
+  width: 100%;
+  padding-left: 4px;
+  max-height: 415px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #101010 transparent;
+}
+
+.KAcrcerrados-box1{
+  width: 100%;
+  max-height: 415px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap: 10px 10px;
+}
+
+
+.KAcrcerrados sep{
+  height: 30px;
+  position: relative;
+  margin: 0 auto;
+  width: 770px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* 1 parte, 2 partes, 1 parte */
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+}
+
+.KAcrcerrados sep l1{
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #333);
+}
+
+.KAcrcerrados sep l2{
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to left, transparent, #333);
+}
+
+.KAcrcerrados sep esta{
+  font-family: "Highborne";
+  font-size: 30px;
+  font-weight: 900;
+  color: #444;
+  display: block;
+  position: relative;
+  line-height: 100%;
+  text-shadow: 2px 2px 0px #000;
+}
+
+.KAcrrecogidito{
+  max-height: 775px;
+  width: 100%;
+  position: relative;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #181818 transparent;
+}
+
+
