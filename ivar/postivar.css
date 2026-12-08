@@ -291,6 +291,8 @@
   text-align: justify;
 }
 
+.pivartexto strong{font-size: 17px;}
+.pivartexto b{font-size: 17px;}
 
 .initialiv{
   font-family: "ivarfont1";
