@@ -501,12 +501,14 @@
   width: 100%;
   height: 1px;
   background: linear-gradient(to right, transparent, #333);
+  position: relative;
 }
 
 .KAcrcerrados sep l2{
   width: 100%;
   height: 1px;
   background: linear-gradient(to left, transparent, #333);
+  position: relative;
 }
 
 .KAcrcerrados sep esta{
