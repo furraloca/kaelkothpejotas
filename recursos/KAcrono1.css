@@ -330,7 +330,8 @@
   width: 10px;
   height: 75px;
   padding: 0px 10px;
-  font-size: 18px;
+  font-size: 16px;
+  line-height: 100%;
   color: var(--groups);
   display: flex;
   align-items: center;
