@@ -352,6 +352,7 @@ color-mix(in srgb, #020202 90%, transparent) 100%);
   font-weight: 900;
   text-shadow: 1px 1px 0px #000;
   letter-spacing: .5px;
+  line-height: 120%;
 }
 
 .ivarbusden2 span{
