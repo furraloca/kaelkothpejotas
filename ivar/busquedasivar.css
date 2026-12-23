@@ -209,7 +209,7 @@ color-mix(in srgb, #020202 90%, transparent) 100%);
   color: var(--groups);
   position: relative;
   bottom: 12px;
-  right: 4px;
+  right: 2px;
 }
 
 .ivarbusden1tit icon:after{
