@@ -247,7 +247,7 @@ color-mix(in srgb, #020202 90%, transparent) 100%);
   background-size: cover;
   background-position: 100% 0%;
   position: absolute;
-  bottom: 0px;
+  bottom: 1px;
   left: -100px;
   filter: grayscale(1)drop-shadow(0px 0px 8px #000);
   opacity: .7;
